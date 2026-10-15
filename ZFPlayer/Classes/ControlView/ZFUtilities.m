@@ -55,7 +55,11 @@
     static NSBundle *bundle = nil;
     static dispatch_once_t onceToken;
     dispatch_once(&onceToken, ^{
+#if SWIFT_PACKAGE
+        bundle = [NSBundle bundleWithPath:[SWIFTPM_MODULE_BUNDLE pathForResource:@"ZFPlayer" ofType:@"bundle"]];
+#else
         bundle = [NSBundle bundleWithPath:[[NSBundle bundleForClass:[self class]] pathForResource:@"ZFPlayer" ofType:@"bundle"]];
+#endif
     });
     return bundle;
 }

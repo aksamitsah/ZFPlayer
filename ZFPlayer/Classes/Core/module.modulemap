@@ -1,0 +1,4 @@
+module ZFPlayer {
+    umbrella "."
+    export *
+}

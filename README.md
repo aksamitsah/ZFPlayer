@@ -27,6 +27,26 @@ Before this, you used ZFPlayer, are you worried about encapsulating avplayer ins
 
 ## 📲 Installation
 
+### Swift Package Manager
+
+Requires Swift tools 5.3+ and iOS 9+. In Xcode, choose **File > Add Package Dependencies** and enter `https://github.com/aksamitsah/ZFPlayer.git`.
+
+Select `ZFPlayer` for the core player, AVPlayer backend, and default controls together. For a smaller integration, select `ZFPlayerCore`, `ZFPlayerAVPlayer`, or `ZFPlayerControlView` as needed; the latter two include the core automatically.
+
+```swift
+import ZFPlayer
+import ZFPlayerAVPlayer
+import ZFPlayerControlView
+```
+
+For Objective-C, use `@import ZFPlayer;`, `@import ZFPlayerAVPlayer;`, and `@import ZFPlayerControlView;`.
+
+The optional ijkplayer backend remains available through CocoaPods; it is not included in the Swift package because it requires IJKMediaFramework.
+
+To list this package on [Swift Package Index](https://swiftpackageindex.com/add-a-package), push these changes to the public repository, create a new semantic version tag containing `Package.swift`, and submit the repository URL on the linked page. Existing release tags do not contain the manifest.
+
+### CocoaPods
+
 ZFPlayer is available through [CocoaPods](https://cocoapods.org). To install it,use player template simply add the following line to your Podfile:
 
 ```objc
